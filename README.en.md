@@ -2,7 +2,7 @@
 
 # Color target and notation experiment: data and code
 
-Sangsun Ahn (Adjunct Professor, AI Software Engineering (Media Engineering), Seoul Media Institute of Technology (SMIT); CEO, M-Robo Inc.) · January 2027
+Sangsun Ahn (Adjunct Professor, Graduate School of Software Technology, Kookmin University; Adjunct Professor, Division of Business Administration, Hoseo University) · January 2027
 
 Data from an experiment on writing colors in prompts: as names or as codes, with or without stating what each color belongs to. It measures how close images from two generation models come to the colors of an original illustration. The paper is in preparation and will be linked here once it is public.
 
