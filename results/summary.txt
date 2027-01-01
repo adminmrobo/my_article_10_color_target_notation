@@ -1,0 +1,67 @@
+
+## Main analysis: 95 scenes
+H1 -2.11 [-2.86, -1.40] Holm p 8.92e-07 dz -0.58
+H2 1.92 [0.49, 3.32] Holm p 0.0109 dz 0.27
+H3 5.31 [4.46, 6.15] Holm p 1.24e-14 dz 1.25
+
+Mean difference from the target colors
+             flux2  qwen21
+cond                      
+none         22.11   20.79
+name_list    18.51   17.93
+code_list    20.69   18.53
+name_target  15.75   15.81
+code_target  18.94   16.73
+
+Mean change from the image without color information
+             flux2  qwen21
+cond                      
+none          0.00    0.00
+name_list    11.67   10.25
+code_list     5.51    5.21
+name_target  15.06   13.83
+code_target   9.44    9.43
+
+flux2: with - without target -2.26 [-3.19, -1.34] | names - codes -2.69 [-3.70, -1.70]
+   name_list - none -3.60 [-5.13, -2.14] p 1.87e-05 | closer by 2+ 52, less than 2 25, farther by 2+ 18
+   code_list - none -1.42 [-2.28, -0.52] p 1.87e-05 | closer by 2+ 36, less than 2 46, farther by 2+ 13
+   name_target - none -6.36 [-8.13, -4.70] p 1.56e-10 | closer by 2+ 58, less than 2 28, farther by 2+ 9
+   code_target - none -3.17 [-4.59, -1.78] p 4.32e-06 | closer by 2+ 53, less than 2 28, farther by 2+ 14
+
+qwen21: with - without target -1.96 [-2.94, -1.02] | names - codes -0.77 [-1.81, 0.29]
+   name_list - none -2.87 [-4.26, -1.56] p 0.000711 | closer by 2+ 40, less than 2 39, farther by 2+ 16
+   code_list - none -2.26 [-3.09, -1.49] p 1.32e-08 | closer by 2+ 38, less than 2 51, farther by 2+ 6
+   name_target - none -4.98 [-6.64, -3.38] p 2.27e-08 | closer by 2+ 49, less than 2 35, farther by 2+ 11
+   code_target - none -4.06 [-5.36, -2.80] p 1.62e-09 | closer by 2+ 51, less than 2 39, farther by 2+ 5
+
+By region
+cond                none  name_list  code_list  name_target  code_target    n
+model  region                                                                
+flux2  background  18.19      16.15      16.60        12.77        16.22   95
+       bottom      26.84      22.58      25.65        20.27        24.11   81
+       top         22.55      17.97      20.96        15.49        17.63   95
+qwen21 background  21.32      18.02      18.99        17.01        18.51  100
+       bottom      22.16      16.05      19.51        15.42        13.62   86
+       top         18.58      18.67      16.84        14.84        16.74  100
+
+Target effect, rank correlation between models 0.16 (p = 0.116)
+
+## All three regions measured: 76 scenes
+H1 -2.16 [-3.00, -1.38] Holm p 2.27e-06 dz -0.60
+H2 1.50 [0.06, 2.95] Holm p 0.0429 dz 0.23
+H3 5.33 [4.36, 6.28] Holm p 7.41e-12 dz 1.26
+
+## Without overlapping scenes: 91 scenes
+H1 -2.20 [-2.98, -1.45] Holm p 6.45e-07 dz -0.60
+H2 1.92 [0.41, 3.39] Holm p 0.0116 dz 0.26
+H3 5.29 [4.43, 6.17] Holm p 6.58e-14 dz 1.23
+
+## Garments only: 95 scenes
+H1 -2.46 [-3.40, -1.56] Holm p 3.76e-06 dz -0.54
+H2 2.82 [0.93, 4.82] Holm p 0.00831 dz 0.28
+H3 6.33 [5.25, 7.44] Holm p 2.59e-14 dz 1.15
+
+## Background only: 95 scenes
+H1 -1.31 [-2.46, -0.22] Holm p 0.0992 dz -0.23
+H2 0.74 [-1.16, 2.71] Holm p 0.32 dz 0.08
+H3 3.76 [2.39, 5.16] Holm p 1.99e-07 dz 0.54

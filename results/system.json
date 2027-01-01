@@ -1,0 +1,60 @@
+{
+ "system": {
+  "os": "win32",
+  "ram_total": 137341960192,
+  "ram_free": 67794173952,
+  "comfyui_version": "0.48.0",
+  "required_frontend_version": "1.61.17",
+  "installed_templates_version": "0.11.134",
+  "required_templates_version": "0.11.134",
+  "comfy_package_versions": [
+   {
+    "name": "comfyui-frontend-package",
+    "installed": "1.61.17",
+    "required": "1.61.17"
+   },
+   {
+    "name": "comfyui-workflow-templates",
+    "installed": "0.11.134",
+    "required": "0.11.134"
+   },
+   {
+    "name": "comfyui-embedded-docs",
+    "installed": "0.5.19",
+    "required": "0.5.19"
+   },
+   {
+    "name": "comfy-aimdo",
+    "installed": "0.6.2",
+    "required": "0.6.2"
+   },
+   {
+    "name": "comfy-kitchen",
+    "installed": "0.2.44",
+    "required": "0.2.44"
+   }
+  ],
+  "python_version": "3.12.16 | packaged by Anaconda, Inc. | (main, Oct 26 2026, 20:13:05) [MSC v.1942 64 bit (AMD64)]",
+  "pytorch_version": "2.14.1+cu130",
+  "embedded_python": false,
+  "deploy_environment": "local-git",
+  "argv": [
+   "main.py",
+   "--listen",
+   "127.0.0.1",
+   "--port",
+   "8189"
+  ]
+ },
+ "devices": [
+  {
+   "name": "cuda:0 NVIDIA GeForce RTX 5060 Ti : cudaMallocAsync",
+   "type": "cuda",
+   "index": 0,
+   "vram_total": 17102733312,
+   "vram_free": 4951785256,
+   "torch_vram_total": 67108864,
+   "torch_vram_free": 32915240
+  }
+ ]
+}
